@@ -1,0 +1,10 @@
+# Test File for Fork PR Edit Experiment
+
+This file is used to test the "Allow edits from maintainers" feature.
+
+## Initial state
+- Created by: kondo (repository owner)
+- Purpose: Demonstrate that maintainers can edit fork branches in PRs
+
+## Contributions
+(Add your contributions below)
