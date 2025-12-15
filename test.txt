@@ -8,3 +8,4 @@ This file is used to test the "Allow edits from maintainers" feature.
 
 ## Contributions
 (Add your contributions below)
+test edit1
